@@ -169,6 +169,14 @@ client.execute('user-abc');
 # AuthroizedClient
 A class that represents a client session which is already authorized and ready to execute HTTP methods
 
+## Method Summary
+Return Type | Method | Description
+----------- | ------ | -----------
+[HttpRequest](#httprequest) | [**get**](#get) | Creates an HTTP GET request
+[HttpRequest](#httprequest) | [**post**](#post) | Creates an HTTP POSTrequest
+[HttpRequest](#httprequest) | [**put**](#put) | Creates an HTTP PUT request
+[HttpRequest](#httprequest) | [**remove**](#remove) | Creates an HTTP DELETE request
+
 ## Method Detail
 
 ### get
@@ -249,6 +257,14 @@ var request = client.remove('http://my-service/param/value');
 
 # HttpRequest
 A class that represents an HTTP request, ready to be executed
+
+## Method Summary
+Return Type | Method | Description
+----------- | ------ | -----------
+[HttpRequest](#httprequest) | [**setURL**](#seturl) | Sets the URL of the request
+[HttpRequest](#httprequest) | [**setContent**](#stcontent) | Sets the body content of the request
+[HttpRequest](#httprequest) | [**addHeader**](#addheader) | Adds an HTTP request header
+[HttpResponse](#httpresponse) | [**execute**](#execute) | Executes the HTTP method and returns a response
 
 ## Method Detail
 
