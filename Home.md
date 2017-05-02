@@ -1,8 +1,7 @@
-**svyOAuth** is an object-oriented API for authenticating per the [OAuth2](https://oauth.net/2/) specification.
 
 # API Documentation
 
-The API consists of the primary class [AuthorizationRequest](#simplesearch), which processes a request to authenticate to an OAuth server.
+**svyOAuth** is an object-oriented API for authenticating per the [OAuth2](https://oauth.net/2/) specification.
 
 **Example**
 
@@ -22,7 +21,15 @@ var res = client.get('http://my-web-service/endpoint').execute();
 // get the response body as string
 var str = res.getContent();
 ```
+## Class Summary
+The API consists of a few key classes.
 
+| Class| Summary
+| ---- | -------
+**[AuthorizationRequest](#authorizationrequest)** | Represents an authorization request to an OAuth server
+**[AuthroizedClient](#authroizedclient)** | Represents an authorized HTTP client session
+**[HttpRequest](#httprequest)** | An HTTP method ready to be executed
+**[HttpResponse](#httpresponse)** | Represents the response returned by an [HttpRequest](#httprequest)
 
 # AuthorizationRequest
 A class that builds and executes an authorization request to the service.
