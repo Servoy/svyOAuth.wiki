@@ -345,6 +345,13 @@ var response = request.execute();
 # HttpResponse
 A class that represents an HTTP response after a request
 
+## Method Summary
+Return Type | Method | Description
+----------- | ------ | -----------
+[Number| [**getStatusCode**](#getstatuscode) | gets the HTTP status code (200==OK)
+[String| [**getStatusMessage**](#getstatusmessage) | gets the HTTP status message
+[String| [**getContent**](#getcontent) | gets the response body content as string
+
 ## Method Detail
 
 ### getStatusCode
