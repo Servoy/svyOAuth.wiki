@@ -229,3 +229,82 @@ String | **url** | The URL target for the DELETE request| Required
 ```
 var request = client.remove('http://my-service/param/value');
 ```
+
+# HttpRequest
+A class that represents an HTTP request, ready to be executed
+
+## Method Detail
+
+### setURL
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **url** | The URL target for the HTTP request| Required
+
+**returns** 
+
+[HttpRequest](#httprequest)
+
+**example**
+
+```
+request.setURL('http://my-service/param/value');
+```
+
+### setContent
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **json** | The body content as a serialized javascript object| Required
+
+**returns** 
+
+[HttpRequest](#httprequest)
+
+**example**
+
+```
+request.setContent('{"name":"value"}');
+```
+
+### addHeader
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **name** | The name of the HTTP header| Required
+String | **value** | The value of the HTTP header| Required
+
+**returns** 
+
+[HttpRequest](#httprequest)
+
+**example**
+
+```
+request.addHeader('Cache-Control', 'no-cache');
+```
+
+### execute
+---
+
+**Params**  
+None
+
+**returns** 
+
+[HttpResponse](#httpresponse)
+
+**example**
+
+```
+var response = request.execute();
+```
