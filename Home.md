@@ -24,10 +24,10 @@ var str = res.getContent();
 ```
 
 
-# authorizationrequest
+# AuthorizationRequest
 A single scope that contains the classes
 
-## Method Summary
+## Method Detail
 
 ### setClientID
 ---
@@ -36,7 +36,7 @@ A single scope that contains the classes
 
 | Type | Name | Summary | Required
 | ---- | ---- | ------- | --------
-String | **clientID** | The client ID need by the auth server| Required
+String | **clientID** | The client ID needed by the auth server| Required
 
 **returns** 
 
@@ -47,4 +47,104 @@ String | **clientID** | The client ID need by the auth server| Required
 ```
 var client = scopes.svyOAuth.createAuthorizationRequest();
 client.setClientID('abc123');
+```
+
+### setClientSecret
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **clientSecret** | The client secret needed by the auth server| Required
+
+**returns** 
+
+[AuthorizationRequest](#authorizationrequest)
+
+**example**
+
+```
+var client = scopes.svyOAuth.createAuthorizationRequest();
+client.setClientSecret('my-secret');
+```
+
+### setTokenServerURL
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **tokenServerURL** | The URL of the service's token server| Required
+
+**returns** 
+
+[AuthorizationRequest](#authorizationrequest)
+
+**example**
+
+```
+var client = scopes.svyOAuth.createAuthorizationRequest();
+client.setTokenServerURL('http://my-service/token');
+```
+
+### setAuthServerURL
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **authServerURL** | The URL of the service's auth server| Required
+
+**returns** 
+
+[AuthorizationRequest](#authorizationrequest)
+
+**example**
+
+```
+var client = scopes.svyOAuth.createAuthorizationRequest();
+client.setAuthServerURL('http://my-service/auth');
+```
+
+### addScope
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **scope** | The name of a scope that will be authorized| Required
+
+**returns** 
+
+[AuthorizationRequest](#authorizationrequest)
+
+**example**
+
+```
+var client = scopes.svyOAuth.createAuthorizationRequest();
+client.addScope('access-to-some-protected-resource');
+```
+
+### execute
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **userName** | The user name of the service. In some cases this may be an arbitrary value as the user is already identified by the clientID| Required
+
+**returns** 
+
+[AuthorizationRequest](#authorizationrequest)
+
+**example**
+
+```
+var client = scopes.svyOAuth.createAuthorizationRequest();
+client.execute('user-abc');
 ```
