@@ -308,3 +308,59 @@ None
 ```
 var response = request.execute();
 ```
+
+# HttpResponse
+A class that represents an HTTP response after a request
+
+## Method Detail
+
+### getStatusCode
+---
+
+**Params**  
+None
+
+**returns** 
+
+*Number* The HTTP Status code
+
+**example**
+
+```
+var response = request.execute();
+var code = response.getStatusCode();
+```
+
+### getStatusMessage
+---
+
+**Params**  
+None
+
+**returns** 
+
+*String* The HTTP Status message
+
+**example**
+
+```
+var response = request.execute();
+var msg= response.getStatusMessage();
+```
+
+### getContent
+---
+
+**Params**  
+None
+
+**returns** 
+
+*String* The HTTP response body as string. In most cases, this is serialized javascript.
+
+**example**
+
+```
+var response = request.execute();
+var content = response.getContent();
+```
