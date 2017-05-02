@@ -25,7 +25,7 @@ var str = res.getContent();
 
 
 # AuthorizationRequest
-A single scope that contains the classes
+A class that builds and executes an authorization request to the service.
 
 ## Method Detail
 
@@ -140,11 +140,92 @@ String | **userName** | The user name of the service. In some cases this may be 
 
 **returns** 
 
-[AuthorizationRequest](#authorizationrequest)
+[AuthroizedClient](#authroizedclient)
 
 **example**
 
 ```
 var client = scopes.svyOAuth.createAuthorizationRequest();
 client.execute('user-abc');
+```
+
+# AuthroizedClient
+A class that represents a client session which is already authorized and ready to execute HTTP methods
+
+## Method Detail
+
+### get
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **url** | The URL target for the GET request| Required
+
+**returns** 
+
+[HttpRequest](#httprequest)
+
+**example**
+
+```
+var request = client.get('http://my-service');
+```
+
+### post
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **url** | The URL target for the POST request| Required
+
+**returns** 
+
+[HttpRequest](#httprequest)
+
+**example**
+
+```
+var request = client.post('http://my-service/param/value');
+```
+
+### put
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **url** | The URL target for the PUT request| Required
+
+**returns** 
+
+[HttpRequest](#httprequest)
+
+**example**
+
+```
+var request = client.put('http://my-service/param/value');
+```
+
+### remove
+---
+
+**Params**  
+
+| Type | Name | Summary | Required
+| ---- | ---- | ------- | --------
+String | **url** | The URL target for the DELETE request| Required
+
+**returns** 
+
+[HttpRequest](#httprequest)
+
+**example**
+
+```
+var request = client.remove('http://my-service/param/value');
 ```
