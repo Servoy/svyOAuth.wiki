@@ -34,6 +34,16 @@ The API consists of a few key classes.
 # AuthorizationRequest
 A class that builds and executes an authorization request to the service.
 
+## Method Summary
+Return Type | Method | Description
+----------- | ------ | -----------
+[AuthorizationRequest](#authorizationrequest) | [**setClientID**](#setclientid) | Adds the OAuth client ID to the request
+[AuthorizationRequest](#authorizationrequest) | [**setClientSecret**](#setclientsecret) | Adds the OAuth client secret to the request
+[AuthorizationRequest](#authorizationrequest) | [**setAuthServerURL**](#setauthserverurl) | Sets the URL of the Authorization server for the authorization flow
+[AuthorizationRequest](#authorizationrequest) | [**setTokenServerURL**](#settokenserverurl) | Sets the URL of the Token server for the authorization flow
+[AuthorizationRequest](#authorizationrequest) | [**addScope**](#addscope) | Identifies a protected resource that will be accessed
+[AuthorizedClient](#authorizedclient) | [**execute**](#execute) | Executes the authorization request and returns a client
+
 ## Method Detail
 
 ### setClientID
