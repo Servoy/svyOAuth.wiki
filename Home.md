@@ -1,3 +1,10 @@
+Welcome to OAuth2 for Servoy
+This module provides OAuth APIs based on the Google Client OAuth project.
+
+# Dependencies 
+This module relies on the Google Client OAuth libraries for Java
+Before starting, [download the libs](https://developers.google.com/api-client-library/java/google-oauth-java-client/download) and place them in your beans folder
+
 
 # API Documentation
 
