@@ -34,7 +34,7 @@ The API consists of a few key classes.
 | Class| Summary
 | ---- | -------
 **[AuthorizationRequest](#authorizationrequest)** | Represents an authorization request to an OAuth server
-**[AuthroizedClient](#authroizedclient)** | Represents an authorized HTTP client session
+**[AuthorizedClient](#authorizedclient)** | Represents an authorized HTTP client session
 **[HttpRequest](#httprequest)** | An HTTP method ready to be executed
 **[HttpResponse](#httpresponse)** | Represents the response returned by an [HttpRequest](#httprequest)
 
@@ -164,7 +164,7 @@ String | **userName** | The user name of the service. In some cases this may be 
 
 **returns** 
 
-[AuthroizedClient](#authroizedclient)
+[AuthorizedClient](#authorizedclient)
 
 **example**
 
@@ -173,7 +173,7 @@ var client = scopes.svyOAuth.createAuthorizationRequest();
 client.execute('user-abc');
 ```
 
-# AuthroizedClient
+# AuthorizedClient
 A class that represents a client session which is already authorized and ready to execute HTTP methods
 
 ## Method Summary
